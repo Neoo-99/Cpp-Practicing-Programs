@@ -3,7 +3,7 @@
 [![Build C++ Programs](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml/badge.svg)](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A collection of standalone C++17 console practice programs covering user input, loops, vectors, numeric accumulation, random numbers, pattern generation, and user-defined functions with input validation.
+A collection of standalone C++17 console practice programs covering user input, loops, vectors, numeric accumulation, random numbers, pattern generation, user-defined functions, and task management with input validation.
 
 ## Programs
 
@@ -15,6 +15,7 @@ A collection of standalone C++17 console practice programs covering user input, 
 | **Rectangle Pattern Generator** | [`src/rectangle_pattern_generator.cpp`](src/rectangle_pattern_generator.cpp) | Takes row count, column count, and a character symbol, then renders a filled rectangle grid in the terminal. | Nested `for` loops, formatted output |
 | **Temperature Converter** | [`src/temperature_converter.cpp`](src/temperature_converter.cpp) | Menu-driven converter between °F and °C with a quit option. | Functions with `double` parameters, `switch`, ternary operator, `do-while` loop, `<cctype>` |
 | **Banking Simulator** | [`src/banking_simulator.cpp`](src/banking_simulator.cpp) | Menu-driven bank account system to show balance, withdraw, and deposit money with invalid-input and insufficient-funds checks. | Functions returning values, `switch`, `do-while` loop, input validation, `std::setprecision`/`std::fixed` |
+| **To-Do List** | [`src/todo_list.cpp`](src/todo_list.cpp) | Menu-driven list to add, list, and remove tasks with search/erase by name. | Functions with `&` reference parameters, `vector::erase`, `switch`, input validation |
 
 ## Project Structure
 
@@ -29,7 +30,8 @@ Cpp-Practicing-Programs/
 │   ├── grade_average_calculator.cpp
 │   ├── number_guessing_game.cpp
 │   ├── rectangle_pattern_generator.cpp
-│   └── temperature_converter.cpp
+│   ├── temperature_converter.cpp
+│   └── todo_list.cpp
 ├── .gitignore
 ├── LICENSE
 ├── Makefile
@@ -55,6 +57,7 @@ Compiled binaries are placed in `bin/`:
 ./bin/grade_average_calculator
 ./bin/banking_simulator
 ./bin/number_guessing_game
+./bin/todo_list
 ./bin/rectangle_pattern_generator
 ./bin/temperature_converter
 ```
@@ -70,6 +73,9 @@ make clean
 ```bash
 g++ -std=c++17 -Wall -Wextra -O2 src/number_guessing_game.cpp -o number_guessing_game
 ./number_guessing_game
+
+g++ -std=c++17 -Wall -Wextra -O2 src/todo_list.cpp -o todo_list
+./todo_list
 ```
 
 > **Note:** These programs call `std::system("clear")` to keep the terminal tidy on Linux/macOS. On Windows, replace `"clear"` with `"cls"` or run them inside WSL/Git Bash.
@@ -77,3 +83,16 @@ g++ -std=c++17 -Wall -Wextra -O2 src/number_guessing_game.cpp -o number_guessing
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Adding New Projects
+
+To add a new C++ practice program to this repo:
+
+1. **Write the source file** in `src/` (e.g., `src/my_new_program.cpp`).
+2. **Add the binary output** step to the Makefile (or compile manually with `g++ -std=c++17 -Wall -Wextra -O2 src/my_new_program.cpp -o my_new_program`).
+3. **Update the Programs table** in this README – add a row with the program name, source path, description, and key concepts.
+4. **Update the Project Structure** diagram to include the new `.cpp` file under `src/`.
+5. **Update the Build output** section to include `./bin/my_new_program` (or run `make` after adding the file to `SRCS` in the Makefile).
+6. **Commit and push**: `git add -A`, `git commit -m "Add my_new_program program"`, `git push origin main`.
+
+Following these steps ensures the README always reflects the current set of programs.
