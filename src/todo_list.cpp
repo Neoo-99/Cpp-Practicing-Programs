@@ -85,6 +85,7 @@ void list_tasks(std::vector <std::string>& tasks){
         for (std::size_t i = 0; i < tasks.size(); i++){
          std::cout << i + 1 << ". " << tasks[i] << "\n";
         }
+        std::cout << "You have " << tasks.size() << " tasks" << "\n";
         std::cout << "=====================================" << "\n";
     }
     
