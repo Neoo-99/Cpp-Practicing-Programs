@@ -1,21 +1,96 @@
+<div align="center">
+
 # C++ Practicing Programs
 
+A growing collection of standalone **C++17** console apps built while mastering C++ fundamentals — from loops and conditionals to functions, input validation, and `std::vector`.
+
 [![Build C++ Programs](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml/badge.svg)](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+![Programs](https://img.shields.io/badge/Programs-7-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A collection of standalone C++17 console practice programs covering user input, loops, vectors, numeric accumulation, random numbers, pattern generation, user-defined functions, and task management with input validation.
+</div>
+
+---
 
 ## Programs
 
-| Program | Source | Description | Key Concepts |
-| --- | --- | --- | --- |
-| **Console Calculator** | [`src/console_calculator.cpp`](src/console_calculator.cpp) | Menu-driven calculator supporting `+`, `-`, `*`, `/`, and `^` with division-by-zero checking and a continue/quit loop. | Functions, `switch`, ternary operator, `<cmath>`, `<cctype>`, `do-while` loop |
-| **Grade Average Calculator** | [`src/grade_average_calculator.cpp`](src/grade_average_calculator.cpp) | Prompts for 5 subject scores, computes the average, and reports whether you passed (`>= 70`) or failed. | `std::vector`, `std::accumulate`, `do-while` loop, conditionals |
-| **Number Guessing Game** | [`src/number_guessing_game.cpp`](src/number_guessing_game.cpp) | Picks a random number from 1 to 10 and guides the player with `LOW` / `HIGH` hints while counting attempts. | `srand`/`rand`, `do-while` loop, state tracking |
-| **Rectangle Pattern Generator** | [`src/rectangle_pattern_generator.cpp`](src/rectangle_pattern_generator.cpp) | Takes row count, column count, and a character symbol, then renders a filled rectangle grid in the terminal. | Nested `for` loops, formatted output |
-| **Temperature Converter** | [`src/temperature_converter.cpp`](src/temperature_converter.cpp) | Menu-driven converter between °F and °C with a quit option. | Functions with `double` parameters, `switch`, ternary operator, `do-while` loop, `<cctype>` |
-| **Banking Simulator** | [`src/banking_simulator.cpp`](src/banking_simulator.cpp) | Menu-driven bank account system to show balance, withdraw, and deposit money with invalid-input and insufficient-funds checks. | Functions returning values, `switch`, `do-while` loop, input validation, `std::setprecision`/`std::fixed` |
-| **To-Do List** | [`src/todo_list.cpp`](src/todo_list.cpp) | Menu-driven list to add, list, and remove tasks with search/erase by name. | Functions with `&` reference parameters, `vector::erase`, `switch`, input validation |
+| # | Program | Source | What It Does | Key Concepts |
+| :-: | --- | --- | --- | --- |
+| 1 | **Rectangle Pattern Generator** | [`src/rectangle_pattern_generator.cpp`](src/rectangle_pattern_generator.cpp) | Renders a custom rows × columns grid using any character symbol. | Nested `for` loops, formatted output |
+| 2 | **Number Guessing Game** | [`src/number_guessing_game.cpp`](src/number_guessing_game.cpp) | Picks a random number (1–10) and gives `LOW` / `HIGH` hints until you win. | `srand`/`rand`, `do-while` loop, attempt counter |
+| 3 | **Grade Average Calculator** | [`src/grade_average_calculator.cpp`](src/grade_average_calculator.cpp) | Collects 1–5 subject scores, averages them, and reports pass/fail (`>= 70`). | `std::vector`, `std::accumulate`, validation |
+| 4 | **Console Calculator** | [`src/console_calculator.cpp`](src/console_calculator.cpp) | Interactive calculator for `+`, `-`, `*`, `/`, and `^` with zero-division guard. | Functions, `switch`, ternary `?:`, `<cmath>`, `<cctype>` |
+| 5 | **Temperature Converter** | [`src/temperature_converter.cpp`](src/temperature_converter.cpp) | Menu-driven converter between Fahrenheit (`°F`) and Celsius (`°C`). | `double` parameters, `switch`, `do-while`, `<cctype>` |
+| 6 | **Banking Simulator** | [`src/banking_simulator.cpp`](src/banking_simulator.cpp) | Account system to check balance, deposit, and withdraw with overdraft protection. | Return-value functions, `std::cin.fail()`, `std::fixed`, `std::setprecision` |
+| 7 | **To-Do List** | [`src/todo_list.cpp`](src/todo_list.cpp) | Interactive task manager to add, list, and remove tasks by name. | Function prototypes, pass-by-reference (`&`), `std::vector::erase` |
+
+---
+
+## Learning Roadmap
+
+- [x] Variables, operators, & `std::cin` / `std::getline`
+- [x] Conditionals (`if`/`else`, `switch`, ternary `?:`)
+- [x] Loops (`for`, `while`, `do-while`, nested loops) & random numbers
+- [x] Functions, prototypes, return values & pass-by-reference (`&`)
+- [x] `std::vector`, `<numeric>`, & stream error handling (`std::cin.fail()`)
+- [ ] Arrays, searching/sorting, & 2D arrays
+- [ ] Pointers, dynamic memory, structs & OOP
+
+---
+
+## Quick Start
+
+### Requirements
+- A C++17 compiler (`g++` 7+ or `clang++` 5+)
+- `make` *(optional)*
+
+### Clone & Build All
+
+```bash
+git clone https://github.com/emostafaa/Cpp-Practicing-Programs.git
+cd Cpp-Practicing-Programs
+make
+```
+
+### Run Any Program
+
+Run directly with `make` (builds + launches in one command):
+
+```bash
+make run-todo_list
+make run-banking_simulator
+make run-console_calculator
+```
+
+Or run the compiled binaries in `bin/`:
+
+```bash
+./bin/<program_name>
+```
+
+See all available `make` targets:
+
+```bash
+make help
+```
+
+Clean compiled binaries:
+
+```bash
+make clean
+```
+
+### Compile a Single File Without `make`
+
+```bash
+g++ -std=c++17 -Wall -Wextra -O2 src/todo_list.cpp -o todo_list
+./todo_list
+```
+
+> **Note:** Programs use `std::system("clear")` for Linux/macOS terminals. On Windows, replace `"clear"` with `"cls"` or run via WSL / Git Bash.
+
+---
 
 ## Project Structure
 
@@ -23,7 +98,9 @@ A collection of standalone C++17 console practice programs covering user input, 
 Cpp-Practicing-Programs/
 ├── .github/
 │   └── workflows/
-│       └── build.yml          # CI workflow to compile all programs on push/PR
+│       └── build.yml          # GitHub Actions CI: compiles all programs on push/PR
+├── bin/
+│   └── todo_list              # Pre-built Linux binary for todo_list (other binaries built locally via make)
 ├── src/
 │   ├── banking_simulator.cpp
 │   ├── console_calculator.cpp
@@ -34,65 +111,22 @@ Cpp-Practicing-Programs/
 │   └── todo_list.cpp
 ├── .gitignore
 ├── LICENSE
-├── Makefile
+├── Makefile                   # Auto-discovers all src/*.cpp files
 └── README.md
 ```
 
-## Getting Started
+---
 
-### Requirements
-- A C++17-compatible compiler (`g++` 7+ or `clang++` 5+)
-- `make` (optional)
+## Adding a New Program
 
-### Build All Programs (with `make`)
+Because the `Makefile` auto-discovers every `*.cpp` file in `src/`, adding a new app takes just 3 steps:
 
-```bash
-make
-```
+1. Save your source file in `src/` (e.g., `src/my_app.cpp`).
+2. Test it with `make run-my_app`.
+3. Add a row to the **Programs** table and **Project Structure** in `README.md`, then commit and push.
 
-Compiled binaries are placed in `bin/`:
-
-```bash
-./bin/console_calculator
-./bin/grade_average_calculator
-./bin/banking_simulator
-./bin/number_guessing_game
-./bin/todo_list
-./bin/rectangle_pattern_generator
-./bin/temperature_converter
-```
-
-To remove build artifacts:
-
-```bash
-make clean
-```
-
-### Compile a Single Program (without `make`)
-
-```bash
-g++ -std=c++17 -Wall -Wextra -O2 src/number_guessing_game.cpp -o number_guessing_game
-./number_guessing_game
-
-g++ -std=c++17 -Wall -Wextra -O2 src/todo_list.cpp -o todo_list
-./todo_list
-```
-
-> **Note:** These programs call `std::system("clear")` to keep the terminal tidy on Linux/macOS. On Windows, replace `"clear"` with `"cls"` or run them inside WSL/Git Bash.
+---
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
-
-## Adding New Projects
-
-To add a new C++ practice program to this repo:
-
-1. **Write the source file** in `src/` (e.g., `src/my_new_program.cpp`).
-2. **Add the binary output** step to the Makefile (or compile manually with `g++ -std=c++17 -Wall -Wextra -O2 src/my_new_program.cpp -o my_new_program`).
-3. **Update the Programs table** in this README – add a row with the program name, source path, description, and key concepts.
-4. **Update the Project Structure** diagram to include the new `.cpp` file under `src/`.
-5. **Update the Build output** section to include `./bin/my_new_program` (or run `make` after adding the file to `SRCS` in the Makefile).
-6. **Commit and push**: `git add -A`, `git commit -m "Add my_new_program program"`, `git push origin main`.
-
-Following these steps ensures the README always reflects the current set of programs.
+Licensed under the [MIT License](LICENSE).
