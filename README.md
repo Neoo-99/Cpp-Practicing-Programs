@@ -4,7 +4,7 @@
 
 A growing collection of standalone **C++17** console apps built while mastering C++ fundamentals — from loops and conditionals to functions, input validation, and `std::vector`.
 
-[![Build C++ Programs](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml/badge.svg)](https://github.com/emostafaa/Cpp-Practicing-Programs/actions/workflows/build.yml)
+[![Build C++ Programs](https://github.com/neo-codes/Cpp-Practicing-Programs/actions/workflows/build.yml/badge.svg)](https://github.com/neo-codes/Cpp-Practicing-Programs/actions/workflows/build.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Programs](https://img.shields.io/badge/Programs-7-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -48,7 +48,7 @@ A growing collection of standalone **C++17** console apps built while mastering 
 ### Clone & Build All
 
 ```bash
-git clone https://github.com/emostafaa/Cpp-Practicing-Programs.git
+git clone https://github.com/neo-codes/Cpp-Practicing-Programs.git
 cd Cpp-Practicing-Programs
 make
 ```
