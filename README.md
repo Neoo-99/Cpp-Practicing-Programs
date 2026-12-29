@@ -6,7 +6,7 @@ A growing collection of standalone **C++17** console apps built while mastering 
 
 [![Build C++ Programs](https://github.com/neo-codes/Cpp-Practicing-Programs/actions/workflows/build.yml/badge.svg)](https://github.com/neo-codes/Cpp-Practicing-Programs/actions/workflows/build.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Programs](https://img.shields.io/badge/Programs-7-brightgreen)
+![Programs](https://img.shields.io/badge/Programs-8-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 </div>
@@ -24,6 +24,7 @@ A growing collection of standalone **C++17** console apps built while mastering 
 | 5 | **Temperature Converter** | [`src/temperature_converter.cpp`](src/temperature_converter.cpp) | Menu-driven converter between Fahrenheit (`°F`) and Celsius (`°C`). | `double` parameters, `switch`, `do-while`, `<cctype>` |
 | 6 | **Banking Simulator** | [`src/banking_simulator.cpp`](src/banking_simulator.cpp) | Account system to check balance, deposit, and withdraw with overdraft protection. | Return-value functions, `std::cin.fail()`, `std::fixed`, `std::setprecision` |
 | 7 | **To-Do List** | [`src/todo_list.cpp`](src/todo_list.cpp) | Interactive task manager to add, list, and remove tasks by name. | Function prototypes, pass-by-reference (`&`), `std::vector::erase` |
+| 8 | **Students Grade Analyzer** | [`src/students_grade_analyzer.cpp`](src/students_grade_analyzer.cpp) | Stores 3 scores per student in a 2D vector, computes each average, and finds the top student. | 2D `std::vector`, range-based `for`, `std::cin.fail()`, `std::fixed`, `std::setprecision` |
 
 ---
 
@@ -33,7 +34,7 @@ A growing collection of standalone **C++17** console apps built while mastering 
 - [x] Conditionals (`if`/`else`, `switch`, ternary `?:`)
 - [x] Loops (`for`, `while`, `do-while`, nested loops) & random numbers
 - [x] Functions, prototypes, return values & pass-by-reference (`&`)
-- [x] `std::vector`, `<numeric>`, & stream error handling (`std::cin.fail()`)
+- [x] `std::vector`, 2D vectors, `<numeric>`, & stream error handling (`std::cin.fail()`)
 - [ ] Arrays, searching/sorting, & 2D arrays
 - [ ] Pointers, dynamic memory, structs & OOP
 
@@ -107,6 +108,7 @@ Cpp-Practicing-Programs/
 │   ├── grade_average_calculator.cpp
 │   ├── number_guessing_game.cpp
 │   ├── rectangle_pattern_generator.cpp
+│   ├── students_grade_analyzer.cpp
 │   ├── temperature_converter.cpp
 │   └── todo_list.cpp
 ├── .gitignore
